@@ -1,0 +1,23 @@
+.form-group {
+margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cột */
+  gap: 20px;
+  max-width: 600px;
+}
+
+.farAbit {
+  display: flex;
+  flex-direction: column;
+}
+
+.farAbit label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.farAbit input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}

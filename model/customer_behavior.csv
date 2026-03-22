@@ -1,0 +1,201 @@
+customer_id,age,gender,income,city,visit_count,time_on_site,pages_viewed,cart_items,previous_purchases,favorite_category,device,is_weekend,purchased
+1,32,Male,516,Da Nang,3,22,13,4,1,Fashion,Mobile,0,1
+2,31,Male,1783,Hanoi,7,24,6,2,3,Home,Mobile,0,1
+3,49,Male,1576,Hanoi,9,5,18,1,5,Sports,Mobile,0,1
+4,37,Male,571,Da Nang,1,5,15,1,1,Fashion,Mobile,0,0
+5,30,Male,1932,Can Tho,10,17,8,0,4,Home,Mobile,1,1
+6,48,Male,1603,Can Tho,3,13,16,3,1,Home,Desktop,1,1
+7,44,Male,1145,Da Nang,1,6,12,3,3,Electronics,Mobile,0,1
+8,40,Male,691,Hanoi,7,14,13,0,5,Sports,Desktop,0,1
+9,23,Female,557,Can Tho,7,6,15,0,2,Home,Desktop,1,0
+10,34,Female,1167,Da Nang,3,11,16,1,2,Fashion,Mobile,0,0
+11,32,Female,502,Da Nang,5,12,3,5,3,Sports,Mobile,0,1
+12,24,Male,1266,Ho Chi Minh,8,5,15,3,3,Sports,Mobile,1,1
+13,19,Female,1438,Hanoi,3,21,13,5,4,Electronics,Mobile,0,1
+14,29,Male,905,Ho Chi Minh,1,5,18,5,1,Fashion,Desktop,0,1
+15,22,Male,1582,Ho Chi Minh,2,30,11,1,0,Electronics,Mobile,0,1
+16,44,Female,601,Da Nang,6,16,3,1,4,Fashion,Desktop,0,1
+17,42,Male,632,Hanoi,1,28,3,1,4,Electronics,Mobile,1,1
+18,33,Female,529,Da Nang,1,9,14,0,1,Sports,Desktop,0,0
+19,26,Male,1172,Hanoi,5,7,20,4,0,Home,Mobile,1,1
+20,23,Male,1556,Can Tho,2,13,16,5,2,Home,Desktop,0,1
+21,50,Female,1338,Can Tho,4,27,11,4,5,Electronics,Mobile,1,1
+22,48,Male,1440,Can Tho,4,29,17,5,4,Electronics,Desktop,1,1
+23,49,Female,1089,Can Tho,8,13,15,2,3,Home,Desktop,0,1
+24,50,Female,1118,Ho Chi Minh,4,26,5,2,4,Sports,Desktop,0,1
+25,43,Female,924,Can Tho,10,17,8,3,4,Sports,Desktop,1,1
+26,45,Female,1478,Can Tho,10,25,12,4,3,Home,Mobile,1,1
+27,22,Female,1682,Hanoi,9,24,19,1,1,Fashion,Mobile,0,1
+28,21,Female,1141,Ho Chi Minh,1,27,19,1,3,Electronics,Desktop,0,1
+29,28,Male,671,Hanoi,10,28,5,1,6,Sports,Mobile,1,1
+30,20,Female,1815,Can Tho,3,12,18,3,5,Home,Mobile,0,1
+31,32,Female,639,Da Nang,8,24,19,5,0,Sports,Desktop,1,1
+32,34,Female,1047,Da Nang,6,5,3,0,6,Sports,Mobile,0,1
+33,34,Female,1707,Can Tho,8,26,14,0,5,Sports,Mobile,0,1
+34,19,Male,1018,Da Nang,2,26,9,3,5,Sports,Desktop,0,1
+35,34,Female,1096,Da Nang,5,20,10,3,5,Electronics,Desktop,1,1
+36,18,Female,1685,Can Tho,6,24,11,2,1,Home,Desktop,1,1
+37,22,Female,1409,Ho Chi Minh,2,16,9,5,6,Electronics,Mobile,0,1
+38,49,Male,1438,Ho Chi Minh,1,23,18,5,1,Sports,Desktop,0,1
+39,26,Male,1834,Ho Chi Minh,7,21,16,3,2,Home,Desktop,1,1
+40,42,Female,733,Can Tho,10,24,8,3,1,Electronics,Mobile,0,1
+41,27,Female,1756,Hanoi,2,28,16,4,3,Fashion,Desktop,1,1
+42,43,Female,580,Ho Chi Minh,8,22,6,0,1,Home,Desktop,1,1
+43,41,Female,1863,Can Tho,3,22,4,4,0,Electronics,Mobile,1,1
+44,44,Female,570,Hanoi,4,29,20,5,5,Home,Mobile,0,1
+45,28,Female,1500,Hanoi,7,22,18,2,1,Electronics,Mobile,0,1
+46,34,Female,1087,Da Nang,3,22,15,0,4,Fashion,Desktop,0,1
+47,42,Female,1436,Can Tho,2,14,12,0,3,Sports,Mobile,0,1
+48,20,Female,1721,Ho Chi Minh,8,27,6,5,3,Electronics,Desktop,0,1
+49,43,Male,1275,Ho Chi Minh,6,17,17,1,3,Electronics,Desktop,0,1
+50,19,Female,1017,Ho Chi Minh,2,22,10,0,2,Home,Mobile,1,1
+51,24,Female,936,Can Tho,1,9,16,5,2,Electronics,Mobile,1,1
+52,19,Male,1433,Ho Chi Minh,3,11,7,3,1,Electronics,Mobile,1,1
+53,27,Male,602,Ho Chi Minh,3,21,10,3,5,Sports,Desktop,1,1
+54,49,Male,1401,Ho Chi Minh,4,9,18,0,0,Home,Mobile,1,0
+55,50,Male,1208,Can Tho,3,10,5,1,0,Home,Desktop,0,0
+56,27,Female,816,Hanoi,8,24,16,1,5,Home,Mobile,0,1
+57,32,Male,551,Ho Chi Minh,1,7,4,1,0,Electronics,Desktop,0,0
+58,44,Female,1001,Da Nang,9,30,9,5,2,Fashion,Desktop,0,1
+59,34,Male,1443,Ho Chi Minh,1,25,19,1,4,Electronics,Mobile,1,1
+60,44,Female,895,Da Nang,1,12,14,2,4,Home,Mobile,1,1
+61,35,Male,1343,Ho Chi Minh,1,21,17,0,5,Electronics,Mobile,1,1
+62,38,Female,1927,Hanoi,3,6,10,0,5,Electronics,Desktop,1,1
+63,20,Male,1531,Ho Chi Minh,6,29,15,2,5,Home,Desktop,0,1
+64,50,Female,1403,Da Nang,5,7,14,2,4,Sports,Mobile,0,1
+65,44,Female,517,Ho Chi Minh,7,27,15,2,0,Sports,Desktop,1,1
+66,19,Female,967,Hanoi,5,9,17,0,1,Fashion,Mobile,1,0
+67,39,Female,879,Da Nang,2,23,4,4,6,Fashion,Mobile,0,1
+68,43,Male,1200,Ho Chi Minh,5,14,5,0,3,Home,Desktop,0,1
+69,23,Male,1704,Hanoi,7,14,19,1,0,Home,Desktop,1,0
+70,29,Male,1312,Can Tho,10,5,15,0,4,Electronics,Mobile,1,1
+71,24,Female,1877,Da Nang,3,29,5,4,2,Fashion,Desktop,1,1
+72,43,Male,1173,Can Tho,10,20,4,2,1,Electronics,Mobile,1,0
+73,21,Female,741,Ho Chi Minh,10,8,13,1,4,Fashion,Desktop,1,1
+74,18,Female,1114,Can Tho,9,21,4,5,0,Sports,Mobile,1,1
+75,22,Female,858,Ho Chi Minh,6,21,15,5,2,Sports,Mobile,1,1
+76,38,Female,1613,Can Tho,3,12,6,1,2,Home,Mobile,0,0
+77,18,Female,1506,Ho Chi Minh,3,26,7,4,4,Fashion,Mobile,1,1
+78,24,Female,1554,Hanoi,3,8,7,4,6,Home,Desktop,1,1
+79,49,Female,1416,Da Nang,7,26,17,4,6,Electronics,Desktop,1,1
+80,33,Female,605,Can Tho,7,13,16,0,3,Fashion,Mobile,1,1
+81,20,Male,1167,Can Tho,3,10,6,3,6,Home,Desktop,0,1
+82,39,Female,617,Ho Chi Minh,6,10,7,5,4,Home,Mobile,1,1
+83,34,Female,1214,Hanoi,1,30,11,0,0,Home,Desktop,0,1
+84,28,Male,1767,Hanoi,6,13,4,2,1,Sports,Desktop,0,0
+85,36,Male,710,Da Nang,9,10,10,3,6,Home,Desktop,0,1
+86,32,Male,948,Da Nang,3,29,8,0,1,Sports,Desktop,1,1
+87,34,Female,608,Da Nang,9,19,15,0,5,Home,Desktop,1,1
+88,24,Female,1397,Can Tho,3,14,12,3,5,Sports,Mobile,0,1
+89,39,Male,882,Can Tho,7,29,5,3,2,Home,Mobile,1,1
+90,22,Female,1947,Da Nang,6,25,9,5,6,Fashion,Mobile,1,1
+91,27,Female,513,Ho Chi Minh,8,16,18,5,5,Sports,Mobile,1,1
+92,44,Female,1481,Can Tho,8,23,9,2,4,Fashion,Mobile,0,1
+93,46,Female,1771,Da Nang,8,29,5,4,5,Home,Desktop,0,1
+94,23,Female,554,Ho Chi Minh,10,14,14,2,2,Sports,Desktop,1,0
+95,21,Female,713,Da Nang,8,17,19,1,3,Fashion,Desktop,1,1
+96,29,Female,1036,Hanoi,10,10,10,4,4,Electronics,Desktop,1,1
+97,27,Male,912,Da Nang,5,5,15,0,2,Fashion,Desktop,1,0
+98,36,Female,1582,Da Nang,7,5,5,4,4,Sports,Desktop,0,1
+99,34,Female,580,Da Nang,3,25,16,5,6,Home,Mobile,1,1
+100,31,Female,914,Da Nang,5,30,13,3,0,Sports,Mobile,0,1
+101,19,Female,1891,Ho Chi Minh,5,6,15,1,0,Sports,Desktop,0,0
+102,32,Male,1714,Hanoi,6,27,8,0,0,Electronics,Mobile,0,1
+103,47,Male,1843,Hanoi,7,21,7,1,6,Electronics,Mobile,1,1
+104,43,Female,1143,Ho Chi Minh,8,14,13,4,3,Home,Mobile,0,1
+105,45,Female,642,Ho Chi Minh,2,25,13,4,0,Fashion,Mobile,0,1
+106,24,Female,1123,Ho Chi Minh,10,10,3,0,0,Sports,Desktop,0,0
+107,40,Female,1996,Ho Chi Minh,10,25,16,1,2,Home,Desktop,1,1
+108,34,Male,1627,Ho Chi Minh,9,15,16,4,0,Fashion,Mobile,0,1
+109,28,Male,1290,Hanoi,3,22,16,2,6,Electronics,Desktop,1,1
+110,34,Female,1093,Ho Chi Minh,7,10,17,4,2,Sports,Mobile,0,1
+111,50,Male,1681,Hanoi,3,29,7,3,3,Sports,Mobile,0,1
+112,30,Male,1263,Can Tho,2,14,19,4,1,Sports,Desktop,0,1
+113,23,Female,629,Can Tho,10,15,9,1,0,Electronics,Mobile,0,0
+114,30,Male,1097,Can Tho,2,7,10,0,2,Home,Mobile,0,0
+115,45,Male,749,Hanoi,10,15,7,2,0,Electronics,Mobile,0,0
+116,42,Female,1280,Can Tho,9,26,17,0,0,Sports,Mobile,0,1
+117,38,Male,912,Da Nang,6,27,7,2,1,Home,Mobile,0,1
+118,47,Female,1342,Da Nang,7,30,8,0,6,Home,Desktop,1,1
+119,43,Female,1209,Da Nang,7,12,8,1,6,Fashion,Desktop,1,1
+120,21,Male,974,Can Tho,5,9,14,1,6,Electronics,Mobile,1,1
+121,19,Male,1823,Da Nang,8,24,5,0,3,Home,Mobile,1,1
+122,26,Female,1594,Hanoi,7,25,14,3,2,Home,Mobile,0,1
+123,41,Male,1604,Hanoi,6,9,9,3,4,Sports,Mobile,1,1
+124,47,Male,1948,Ho Chi Minh,1,30,13,2,1,Electronics,Desktop,1,1
+125,33,Female,1002,Hanoi,7,15,7,1,6,Fashion,Mobile,1,1
+126,42,Female,1449,Ho Chi Minh,6,6,3,3,5,Home,Mobile,1,1
+127,36,Male,1304,Hanoi,2,21,15,5,2,Electronics,Mobile,1,1
+128,30,Female,1845,Can Tho,8,9,8,2,4,Electronics,Mobile,0,1
+129,26,Female,1357,Ho Chi Minh,1,9,15,2,6,Sports,Desktop,0,1
+130,31,Male,1264,Hanoi,4,12,13,1,4,Fashion,Mobile,0,1
+131,37,Male,1247,Da Nang,6,18,5,5,4,Fashion,Mobile,1,1
+132,49,Male,1695,Hanoi,1,23,14,2,6,Fashion,Mobile,1,1
+133,23,Female,1293,Hanoi,4,9,11,1,4,Fashion,Mobile,0,1
+134,50,Female,1733,Hanoi,6,14,8,2,6,Home,Desktop,1,1
+135,38,Male,1361,Hanoi,9,19,12,5,6,Electronics,Desktop,0,1
+136,21,Male,1504,Da Nang,9,19,19,1,0,Home,Desktop,0,0
+137,21,Female,969,Da Nang,7,7,18,0,1,Sports,Mobile,1,0
+138,46,Male,1667,Hanoi,3,23,19,2,3,Sports,Desktop,1,1
+139,27,Male,1017,Hanoi,10,12,4,3,3,Fashion,Mobile,1,1
+140,21,Female,581,Hanoi,7,26,7,2,3,Electronics,Mobile,0,1
+141,45,Female,1938,Hanoi,8,26,13,0,6,Electronics,Desktop,0,1
+142,28,Female,1077,Hanoi,4,7,16,5,5,Electronics,Desktop,0,1
+143,46,Male,915,Can Tho,8,21,17,1,4,Home,Desktop,0,1
+144,31,Male,1009,Can Tho,10,12,11,0,4,Sports,Mobile,1,1
+145,42,Female,1986,Hanoi,8,15,20,3,6,Electronics,Mobile,1,1
+146,26,Male,1153,Da Nang,5,25,17,3,5,Electronics,Mobile,0,1
+147,19,Male,545,Can Tho,8,28,11,4,5,Sports,Mobile,1,1
+148,35,Male,1966,Da Nang,8,13,18,3,2,Home,Mobile,1,1
+149,30,Male,1587,Ho Chi Minh,5,16,19,1,0,Electronics,Mobile,0,0
+150,20,Female,1662,Hanoi,7,29,17,1,1,Fashion,Desktop,1,1
+151,26,Female,619,Ho Chi Minh,8,21,20,5,5,Sports,Desktop,0,1
+152,49,Male,746,Hanoi,7,18,15,4,6,Fashion,Mobile,1,1
+153,23,Female,1557,Can Tho,10,9,11,4,0,Electronics,Mobile,0,1
+154,32,Male,1989,Da Nang,9,23,4,1,3,Sports,Desktop,1,1
+155,29,Male,1147,Da Nang,4,8,11,3,6,Home,Mobile,0,1
+156,46,Male,564,Can Tho,8,22,7,5,0,Home,Desktop,1,1
+157,47,Male,823,Ho Chi Minh,9,6,16,1,4,Electronics,Mobile,0,1
+158,45,Male,1009,Hanoi,6,11,10,1,6,Electronics,Desktop,1,1
+159,21,Male,1254,Hanoi,7,23,11,0,2,Sports,Desktop,0,1
+160,21,Female,780,Ho Chi Minh,2,14,6,1,3,Sports,Mobile,0,1
+161,25,Male,1774,Ho Chi Minh,5,12,9,5,3,Electronics,Desktop,1,1
+162,25,Female,756,Can Tho,10,5,16,1,3,Electronics,Desktop,0,1
+163,31,Female,908,Hanoi,7,30,15,1,6,Home,Desktop,1,1
+164,33,Male,1369,Hanoi,1,27,7,3,1,Sports,Mobile,1,1
+165,31,Male,1431,Can Tho,10,23,20,5,6,Electronics,Desktop,0,1
+166,19,Female,521,Ho Chi Minh,3,7,9,5,4,Fashion,Mobile,0,1
+167,31,Male,1171,Ho Chi Minh,5,22,10,0,4,Electronics,Desktop,1,1
+168,28,Male,984,Hanoi,10,19,20,0,5,Fashion,Mobile,1,1
+169,39,Male,1733,Can Tho,1,22,19,3,2,Fashion,Mobile,1,1
+170,50,Female,1941,Can Tho,8,16,12,5,4,Electronics,Mobile,1,1
+171,21,Male,1440,Ho Chi Minh,9,7,13,3,1,Sports,Mobile,0,1
+172,46,Male,1220,Hanoi,1,11,12,1,4,Sports,Mobile,0,1
+173,40,Female,1460,Da Nang,3,18,7,2,5,Fashion,Mobile,1,1
+174,31,Male,1395,Da Nang,3,22,4,1,5,Fashion,Desktop,0,1
+175,48,Male,1153,Ho Chi Minh,3,16,16,5,3,Electronics,Desktop,0,1
+176,24,Female,1033,Ho Chi Minh,1,10,3,2,0,Fashion,Desktop,0,0
+177,35,Male,1858,Hanoi,10,26,13,0,5,Fashion,Desktop,1,1
+178,27,Male,577,Hanoi,6,20,10,3,6,Sports,Mobile,0,1
+179,37,Female,1311,Hanoi,8,14,3,5,5,Home,Desktop,1,1
+180,44,Male,627,Ho Chi Minh,2,17,7,0,5,Home,Desktop,0,1
+181,46,Female,1545,Hanoi,8,7,14,4,0,Fashion,Desktop,0,1
+182,39,Female,1492,Can Tho,1,6,14,1,1,Fashion,Desktop,0,0
+183,35,Male,1424,Can Tho,3,28,18,2,0,Home,Desktop,1,1
+184,19,Male,578,Da Nang,4,16,14,3,5,Fashion,Desktop,1,1
+185,24,Female,848,Can Tho,10,12,9,4,0,Home,Desktop,1,1
+186,18,Female,696,Can Tho,6,11,13,1,1,Electronics,Mobile,0,0
+187,45,Male,1772,Hanoi,4,11,13,1,4,Sports,Mobile,1,1
+188,43,Female,1361,Ho Chi Minh,6,8,10,1,0,Electronics,Desktop,0,0
+189,49,Male,581,Ho Chi Minh,9,25,19,4,4,Sports,Desktop,0,1
+190,19,Female,1812,Can Tho,9,26,12,1,4,Electronics,Mobile,0,1
+191,28,Male,778,Hanoi,6,17,16,4,1,Home,Desktop,0,1
+192,45,Male,1155,Ho Chi Minh,9,15,3,0,4,Fashion,Mobile,0,1
+193,37,Female,839,Can Tho,2,8,15,3,3,Fashion,Desktop,1,1
+194,39,Female,1770,Hanoi,10,22,17,0,6,Sports,Mobile,0,1
+195,41,Male,1100,Hanoi,3,11,5,5,6,Electronics,Mobile,1,1
+196,48,Female,621,Da Nang,3,30,16,3,0,Fashion,Mobile,0,1
+197,26,Female,1120,Can Tho,4,14,11,4,1,Fashion,Mobile,0,1
+198,50,Male,822,Hanoi,9,5,20,5,3,Home,Desktop,1,1
+199,31,Male,929,Can Tho,6,6,15,4,4,Sports,Mobile,1,1
+200,27,Female,1905,Can Tho,1,16,5,3,3,Home,Desktop,1,1
